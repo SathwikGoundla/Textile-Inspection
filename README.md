@@ -137,6 +137,9 @@ textile_inspection/
 ### Webcam (default)
 Auto-detected at `/dev/video0` or index 0.
 
+### Demo Mode (No Webcam Required)
+If no physical camera or RTSP stream is available, the backend automatically falls back to synthetic demo frames so the inspection pipeline and WebSocket dashboard can still be tested locally.
+
 ### RTSP Industrial Camera
 ```bash
 export CAMERA_RTSP_URL="rtsp://192.168.1.100:554/stream"
